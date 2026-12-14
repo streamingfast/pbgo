@@ -13,6 +13,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Fixed `generate.sh` to output at repository root instead of non-existent `pb` directory and to resolve proto revision from a git worktree.
 
+## Unreleased
+
+### Added
+
+* Added `pbfirehose.E_Element` and `pbfirehose.E_Quantity` field option extensions (`(firehose.element)`, `(firehose.quantity)`) to `firehose/options.proto` bindings.
+
 ## 2023-12-08
 
 ## Removed
